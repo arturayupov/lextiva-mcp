@@ -1,0 +1,58 @@
+{
+  "name": "@arturayupov/lextiva-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing the Lextiva compliance reference dataset — 18 privacy + AI regulations, jurisdictions, document types, data-subject rights, and the matrix between them. Lets Claude / Cursor / any MCP-aware AI agent answer privacy and compliance questions with verifiable, primary-sourced data.",
+  "type": "module",
+  "bin": {
+    "lextiva-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('dist/index.js', 0o755)\"",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "compliance",
+    "gdpr",
+    "ccpa",
+    "cpra",
+    "eu-ai-act",
+    "privacy",
+    "legaltech",
+    "claude",
+    "cursor"
+  ],
+  "author": "Artur Ayupov <hello@lextiva.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arturayupov/lextiva-mcp.git"
+  },
+  "homepage": "https://lextiva.com",
+  "bugs": {
+    "url": "https://github.com/arturayupov/lextiva-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}

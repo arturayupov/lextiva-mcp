@@ -1,0 +1,309 @@
+[
+  {
+    "id": "gdpr",
+    "name": "General Data Protection Regulation",
+    "short_name": "GDPR",
+    "jurisdiction_id": "eu",
+    "effective_date": "2018-05-25",
+    "scope": "Personal data of EU residents, regardless of where the controller or processor is established (Art. 3 extraterritorial application).",
+    "official_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "applicable_to": ["data controllers", "data processors"],
+    "key_articles": [
+      { "article": "Article 6", "title": "Lawful basis for processing", "doc_implications": ["privacy_policy", "gdpr_notice"] },
+      { "article": "Articles 13-14", "title": "Information to be provided where data are collected from / about the data subject", "doc_implications": ["privacy_policy", "gdpr_notice"] },
+      { "article": "Articles 15-22", "title": "Data subject rights", "doc_implications": ["privacy_policy", "gdpr_notice"] },
+      { "article": "Article 28", "title": "Processor obligations (DPAs)", "doc_implications": ["dpa"] },
+      { "article": "Article 32", "title": "Security of processing (TOMs)", "doc_implications": ["privacy_policy", "dpa"] },
+      { "article": "Article 33", "title": "Breach notification — 72 hours to supervisory authority", "doc_implications": ["privacy_policy", "dpa"] },
+      { "article": "Articles 44-49", "title": "Transfers of personal data to third countries", "doc_implications": ["privacy_policy", "dpa"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "restriction", "objection", "automated_decision_making"],
+    "supervisory_authority": "National Data Protection Authorities; coordinated via the European Data Protection Board (EDPB)"
+  },
+  {
+    "id": "uk_gdpr",
+    "name": "UK General Data Protection Regulation",
+    "short_name": "UK GDPR",
+    "jurisdiction_id": "uk",
+    "effective_date": "2021-01-01",
+    "scope": "Personal data of UK residents. Mirrors EU GDPR with UK-specific adjustments via the Data Protection Act 2018.",
+    "official_url": "https://www.legislation.gov.uk/eur/2016/679/contents",
+    "applicable_to": ["data controllers", "data processors"],
+    "key_articles": [
+      { "article": "Article 6", "title": "Lawful basis for processing", "doc_implications": ["privacy_policy", "gdpr_notice"] },
+      { "article": "Articles 13-14", "title": "Information to be provided to data subjects", "doc_implications": ["privacy_policy", "gdpr_notice"] },
+      { "article": "Article 28", "title": "Processor obligations", "doc_implications": ["dpa"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "restriction", "objection", "automated_decision_making"],
+    "supervisory_authority": "Information Commissioner's Office (ICO)"
+  },
+  {
+    "id": "eprivacy",
+    "name": "ePrivacy Directive",
+    "short_name": "ePrivacy",
+    "jurisdiction_id": "eu",
+    "effective_date": "2002-07-12",
+    "scope": "Confidentiality of electronic communications. Most-cited section: Article 5(3) — consent for storing or accessing information on terminal equipment (cookies, local storage).",
+    "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058",
+    "applicable_to": ["website operators", "telecom + electronic communication providers"],
+    "key_articles": [
+      { "article": "Article 5(3)", "title": "Cookie consent + access to information on terminal equipment", "doc_implications": ["cookie_policy"] },
+      { "article": "Article 13", "title": "Unsolicited communications (electronic marketing consent)", "doc_implications": ["privacy_policy", "terms_of_service"] }
+    ],
+    "data_subject_rights": [],
+    "notes": "Implemented via national law in each EU member state (e.g. DSGVO in Germany, CNIL guidance in France). To-be-replaced by the ePrivacy Regulation (still in proposal as of 2026-05)."
+  },
+  {
+    "id": "uk_pecr",
+    "name": "Privacy and Electronic Communications Regulations",
+    "short_name": "UK PECR",
+    "jurisdiction_id": "uk",
+    "effective_date": "2003-12-11",
+    "scope": "UK implementation of the ePrivacy Directive: cookies, electronic marketing, location data, traffic data.",
+    "official_url": "https://www.legislation.gov.uk/uksi/2003/2426/contents/made",
+    "applicable_to": ["UK website operators", "UK marketers"],
+    "key_articles": [
+      { "article": "Regulation 6", "title": "Cookie consent", "doc_implications": ["cookie_policy"] },
+      { "article": "Regulations 22-23", "title": "Electronic marketing consent", "doc_implications": ["privacy_policy", "terms_of_service"] }
+    ],
+    "data_subject_rights": [],
+    "supervisory_authority": "Information Commissioner's Office (ICO)"
+  },
+  {
+    "id": "eu_ai_act",
+    "name": "EU Artificial Intelligence Act (Regulation (EU) 2024/1689)",
+    "short_name": "EU AI Act",
+    "jurisdiction_id": "eu",
+    "effective_date": "2026-02-02",
+    "scope": "AI systems placed on the market or put into service in the EU, regardless of where the provider is established. Risk-based classification: prohibited / high-risk / limited-risk / minimal-risk.",
+    "official_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+    "applicable_to": ["AI providers", "AI deployers", "AI distributors", "AI importers"],
+    "key_articles": [
+      { "article": "Article 5", "title": "Prohibited AI practices (social scoring, real-time biometric ID, emotion recognition in workplaces)", "doc_implications": ["ai_use_policy", "terms_of_service"] },
+      { "article": "Article 50", "title": "Transparency obligations for limited-risk AI (chatbots, deepfakes, AI-generated content)", "doc_implications": ["ai_use_policy", "privacy_policy"] },
+      { "article": "Articles 53-55", "title": "General-purpose AI model obligations", "doc_implications": ["ai_use_policy"] }
+    ],
+    "data_subject_rights": ["automated_decision_making"],
+    "supervisory_authority": "EU AI Office + national AI authorities (one per Member State)",
+    "phased_compliance": [
+      { "date": "2025-02-02", "milestone": "Prohibited AI practices ban begins" },
+      { "date": "2025-08-02", "milestone": "GPAI obligations apply" },
+      { "date": "2026-08-02", "milestone": "High-risk AI obligations apply" },
+      { "date": "2027-08-02", "milestone": "Full applicability for high-risk AI in Annex I" }
+    ]
+  },
+  {
+    "id": "coppa",
+    "name": "Children's Online Privacy Protection Act",
+    "short_name": "COPPA",
+    "jurisdiction_id": "us",
+    "effective_date": "2000-04-21",
+    "scope": "Personal information of children under 13 collected online by operators of websites, online services, or apps directed to children.",
+    "official_url": "https://www.law.cornell.edu/uscode/text/15/chapter-91",
+    "applicable_to": ["operators of websites / online services directed to children", "operators with actual knowledge of collecting from children"],
+    "key_articles": [
+      { "article": "15 USC § 6502", "title": "Notice + parental consent before collection from children under 13", "doc_implications": ["privacy_policy"] },
+      { "article": "15 USC § 6503", "title": "FTC rule implementing COPPA (16 CFR Part 312)", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "erasure"],
+    "supervisory_authority": "US Federal Trade Commission (FTC)",
+    "notes": "California's CalOPPA + several state laws extend additional protections to teens under 16."
+  },
+  {
+    "id": "ccpa_cpra",
+    "name": "California Consumer Privacy Act, as amended by CPRA",
+    "short_name": "CCPA/CPRA",
+    "jurisdiction_id": "us_ca",
+    "effective_date": "2020-01-01",
+    "effective_date_amendments": "2023-01-01 (CPRA enforcement)",
+    "scope": "California residents' personal information collected by businesses meeting one of three thresholds (revenue $25M+, 100k+ consumers, or 50%+ revenue from selling/sharing PI).",
+    "official_url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=3.&part=4.&lawCode=CIV&title=1.81.5",
+    "applicable_to": ["for-profit businesses meeting CCPA thresholds"],
+    "key_articles": [
+      { "article": "§ 1798.100", "title": "Right to know — categories of PI + notice at collection", "doc_implications": ["privacy_policy", "ccpa_notice"] },
+      { "article": "§ 1798.105", "title": "Right to delete", "doc_implications": ["privacy_policy", "ccpa_notice"] },
+      { "article": "§ 1798.106", "title": "Right to correct (CPRA addition)", "doc_implications": ["privacy_policy", "ccpa_notice"] },
+      { "article": "§ 1798.120", "title": "Right to opt out of sale or sharing", "doc_implications": ["privacy_policy", "ccpa_notice"] },
+      { "article": "§ 1798.121", "title": "Right to limit use of sensitive PI (CPRA addition)", "doc_implications": ["privacy_policy", "ccpa_notice"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "California Privacy Protection Agency (CPPA)"
+  },
+  {
+    "id": "caloppa",
+    "name": "California Online Privacy Protection Act",
+    "short_name": "CalOPPA",
+    "jurisdiction_id": "us_ca",
+    "effective_date": "2004-07-01",
+    "scope": "Commercial websites or online services that collect personally identifiable information from California consumers.",
+    "official_url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=8.&part=2.&lawCode=BPC&title=1.&chapter=22.",
+    "applicable_to": ["operators of commercial websites collecting CA PI"],
+    "key_articles": [
+      { "article": "§ 22575", "title": "Privacy policy required, conspicuously posted", "doc_implications": ["privacy_policy"] },
+      { "article": "§ 22577", "title": "Disclosure of DNT response + third-party tracking", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["opt_out_sale_or_sharing"],
+    "supervisory_authority": "California Attorney General"
+  },
+  {
+    "id": "vcdpa",
+    "name": "Virginia Consumer Data Protection Act",
+    "short_name": "VCDPA",
+    "jurisdiction_id": "us_va",
+    "effective_date": "2023-01-01",
+    "scope": "Personal data of Virginia residents collected by controllers meeting thresholds (100k+ consumers, OR 25k+ consumers + 50%+ revenue from sale of PI).",
+    "official_url": "https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/",
+    "applicable_to": ["for-profit controllers meeting VCDPA thresholds"],
+    "key_articles": [
+      { "article": "§ 59.1-578", "title": "Consumer rights (access / correct / delete / portability / opt-out)", "doc_implications": ["privacy_policy"] },
+      { "article": "§ 59.1-579", "title": "Privacy notice (Virginia-specific disclosures)", "doc_implications": ["privacy_policy"] },
+      { "article": "§ 59.1-580", "title": "DPA requirements between controllers + processors", "doc_implications": ["dpa"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Virginia Attorney General"
+  },
+  {
+    "id": "cpa",
+    "name": "Colorado Privacy Act",
+    "short_name": "CPA",
+    "jurisdiction_id": "us_co",
+    "effective_date": "2023-07-01",
+    "scope": "Personal data of Colorado residents collected by controllers meeting thresholds (100k+ consumers OR 25k+ + revenue from sale).",
+    "official_url": "https://leg.colorado.gov/sites/default/files/2021a_190_signed.pdf",
+    "applicable_to": ["for-profit + non-profit controllers meeting CPA thresholds"],
+    "key_articles": [
+      { "article": "§ 6-1-1306", "title": "Consumer rights — including GPC signal recognition", "doc_implications": ["privacy_policy"] },
+      { "article": "§ 6-1-1308", "title": "Universal opt-out mechanism (UOOM) requirement", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Colorado Attorney General"
+  },
+  {
+    "id": "ctdpa",
+    "name": "Connecticut Data Privacy Act",
+    "short_name": "CTDPA",
+    "jurisdiction_id": "us_ct",
+    "effective_date": "2023-07-01",
+    "scope": "Personal data of Connecticut residents, with thresholds similar to VCDPA/CPA.",
+    "official_url": "https://www.cga.ct.gov/2022/ACT/PA/PDF/2022PA-00015-R00SB-00006-PA.pdf",
+    "applicable_to": ["controllers processing PD of 100k+ CT consumers OR 25k+ + 25%+ revenue from sale"],
+    "key_articles": [
+      { "article": "Section 4", "title": "Consumer rights", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 6", "title": "Privacy notice content", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Connecticut Attorney General"
+  },
+  {
+    "id": "ucpa",
+    "name": "Utah Consumer Privacy Act",
+    "short_name": "UCPA",
+    "jurisdiction_id": "us_ut",
+    "effective_date": "2023-12-31",
+    "scope": "Personal data of Utah consumers — narrower scope than other state laws (revenue + consumer thresholds, plus Utah-specific carve-outs).",
+    "official_url": "https://le.utah.gov/~2022/bills/static/SB0227.html",
+    "applicable_to": ["controllers with $25M+ revenue + 100k+ consumers OR 25k+ + 50%+ revenue from sale"],
+    "key_articles": [
+      { "article": "13-61-201", "title": "Consumer rights (access / delete / portability / opt-out — no correction right)", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "erasure", "portability", "opt_out_sale_or_sharing"],
+    "supervisory_authority": "Utah Attorney General",
+    "notes": "Notably narrower than VCDPA/CPA: no right to correct, no opt-in for sensitive data."
+  },
+  {
+    "id": "tdpsa",
+    "name": "Texas Data Privacy and Security Act",
+    "short_name": "TDPSA",
+    "jurisdiction_id": "us_tx",
+    "effective_date": "2024-07-01",
+    "scope": "Personal data of Texas residents collected by entities that conduct business in TX or produce products/services consumed by TX residents — no revenue threshold (applies to small businesses too, unlike most state laws).",
+    "official_url": "https://capitol.texas.gov/tlodocs/88R/billtext/pdf/HB00004F.pdf",
+    "applicable_to": ["any entity processing PD of TX residents (except small businesses + specific carve-outs)"],
+    "key_articles": [
+      { "article": "§ 541.051", "title": "Consumer rights", "doc_implications": ["privacy_policy"] },
+      { "article": "§ 541.052", "title": "Privacy notice requirements", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Texas Attorney General",
+    "notes": "Distinctive 'no revenue threshold' — smallest businesses with TX customers are in scope, unlike most state laws."
+  },
+  {
+    "id": "ocpa",
+    "name": "Oregon Consumer Privacy Act",
+    "short_name": "OCPA",
+    "jurisdiction_id": "us_or",
+    "effective_date": "2024-07-01",
+    "scope": "Personal data of Oregon residents. Applies to controllers with 100k+ consumers OR 25k+ + 25%+ revenue from sale.",
+    "official_url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB619",
+    "applicable_to": ["for-profit + non-profit controllers meeting thresholds"],
+    "key_articles": [
+      { "article": "Section 4", "title": "Consumer rights", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Oregon Attorney General"
+  },
+  {
+    "id": "mtcdpa",
+    "name": "Montana Consumer Data Privacy Act",
+    "short_name": "MTCDPA",
+    "jurisdiction_id": "us_mt",
+    "effective_date": "2024-10-01",
+    "scope": "Personal data of Montana residents. Thresholds: 50k+ consumers OR 25k+ + 25%+ revenue from sale.",
+    "official_url": "https://leg.mt.gov/bills/2023/billpdf/SB0384.pdf",
+    "applicable_to": ["controllers meeting MTCDPA thresholds"],
+    "key_articles": [
+      { "article": "Section 4", "title": "Consumer rights", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing"],
+    "supervisory_authority": "Montana Attorney General"
+  },
+  {
+    "id": "fdbr",
+    "name": "Florida Digital Bill of Rights",
+    "short_name": "FDBR",
+    "jurisdiction_id": "us_fl",
+    "effective_date": "2024-07-01",
+    "scope": "Personal data of Florida residents. High threshold: $1B+ global revenue (narrowest state law in coverage of operators).",
+    "official_url": "https://www.flsenate.gov/Session/Bill/2023/262",
+    "applicable_to": ["for-profit controllers with $1B+ revenue meeting specific FDBR triggers"],
+    "key_articles": [
+      { "article": "§ 501.704", "title": "Consumer rights", "doc_implications": ["privacy_policy"] },
+      { "article": "§ 501.713", "title": "Right to opt out of profiling that produces a significant decision", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Florida Department of Legal Affairs",
+    "notes": "High revenue threshold means it targets very large enterprises; most SMBs are out of scope."
+  },
+  {
+    "id": "pipeda",
+    "name": "Personal Information Protection and Electronic Documents Act",
+    "short_name": "PIPEDA",
+    "jurisdiction_id": "ca",
+    "effective_date": "2001-01-01",
+    "scope": "Personal information collected by private-sector organizations in the course of commercial activities, throughout Canada (with provincial substitution in Alberta, BC, Quebec).",
+    "official_url": "https://laws-lois.justice.gc.ca/eng/acts/p-8.6/",
+    "applicable_to": ["private-sector organizations in Canada"],
+    "key_articles": [
+      { "article": "Schedule 1 Principle 4.8", "title": "Openness — readily available information about policies + practices", "doc_implications": ["privacy_policy"] },
+      { "article": "Schedule 1 Principle 4.9", "title": "Individual access", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification"],
+    "supervisory_authority": "Office of the Privacy Commissioner of Canada (OPC)"
+  },
+  {
+    "id": "casl",
+    "name": "Canada's Anti-Spam Legislation",
+    "short_name": "CASL",
+    "jurisdiction_id": "ca",
+    "effective_date": "2014-07-01",
+    "scope": "Commercial electronic messages (email, SMS, social media DMs) sent to Canadian recipients. Express or implied consent required.",
+    "official_url": "https://laws-lois.justice.gc.ca/eng/acts/E-1.6/",
+    "applicable_to": ["any sender of commercial electronic messages to Canadian recipients"],
+    "key_articles": [
+      { "article": "Section 6", "title": "Prohibition on sending commercial electronic messages without consent", "doc_implications": ["terms_of_service", "privacy_policy"] },
+      { "article": "Section 10", "title": "Consent record-keeping requirements", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": [],
+    "supervisory_authority": "Canadian Radio-television and Telecommunications Commission (CRTC)"
+  }
+]

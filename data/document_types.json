@@ -1,0 +1,137 @@
+[
+  {
+    "id": "privacy_policy",
+    "name": "Privacy Policy",
+    "short_description": "Public-facing disclosure of what personal data the operator collects, why, with whom it's shared, and how data subjects exercise their rights.",
+    "audience": "End users / website visitors / app users",
+    "mandatory_under": [
+      "gdpr", "uk_gdpr", "ccpa_cpra", "vcdpa", "cpa", "ctdpa", "ucpa",
+      "tdpsa", "ocpa", "mtcdpa", "fdbr", "caloppa", "pipeda"
+    ],
+    "typical_sections": [
+      "Identity of controller / contact details",
+      "Categories of personal data collected",
+      "Purposes of processing + legal bases (GDPR Art. 6)",
+      "Categories of recipients / sub-processors",
+      "International transfer mechanisms",
+      "Retention periods per category",
+      "Data subject rights + how to exercise them",
+      "Children's data handling (COPPA / Article 8 GDPR)",
+      "Contact for Data Subject Requests",
+      "Changes-to-policy mechanism + effective date"
+    ],
+    "format_conventions": ["plain language", "no excessive legalese", "discoverable from site footer + at-collection"]
+  },
+  {
+    "id": "terms_of_service",
+    "name": "Terms of Service",
+    "short_description": "Contractual terms governing the user's relationship with the operator: acceptable use, liability, dispute resolution, governing law.",
+    "audience": "Users entering into a relationship with the operator",
+    "mandatory_under": [],
+    "typical_sections": [
+      "Acceptance of terms (clickwrap / browsewrap)",
+      "Account terms + eligibility",
+      "Acceptable use policy",
+      "Subscription / one-time / hybrid pricing terms",
+      "Intellectual property rights",
+      "User-generated content + licenses granted to operator",
+      "Limitation of liability",
+      "Indemnification",
+      "Dispute resolution + arbitration",
+      "Governing law + venue",
+      "Termination + survival"
+    ],
+    "notes": "Not mandated by privacy statutes per se, but every privacy statute presumes a contractual relationship exists. Required by every payment processor (Stripe, PayPal) and app marketplace (App Store, Play Store)."
+  },
+  {
+    "id": "cookie_policy",
+    "name": "Cookie Policy",
+    "short_description": "Per-cookie disclosure: name, purpose, duration, category, third-party origin. Often paired with a runtime consent banner (which this document doesn't replace).",
+    "audience": "Website visitors before / at the moment of consent capture",
+    "mandatory_under": ["gdpr", "uk_gdpr", "eprivacy", "uk_pecr", "ccpa_cpra"],
+    "typical_sections": [
+      "What cookies are + how they work",
+      "Per-cookie inventory: name, purpose, duration, party (1st/3rd), category",
+      "Local storage + IndexedDB + session storage disclosure",
+      "How to change consent + how to withdraw",
+      "Links to third-party cookie policies (Google, Meta, etc.)",
+      "Contact for cookie-related questions"
+    ],
+    "notes": "Often confused with the runtime consent mechanism (CMP). The Cookie Policy is the disclosure document; the CMP is the banner UI."
+  },
+  {
+    "id": "gdpr_notice",
+    "name": "GDPR Notice",
+    "short_description": "Standalone, EU/UK-targeted addendum or notice covering GDPR Articles 13-14 transparency requirements, separated for clarity from a US-leaning Privacy Policy.",
+    "audience": "EU/UK data subjects specifically",
+    "mandatory_under": [],
+    "typical_sections": [
+      "Operator identity + EU representative (Art. 27) if applicable",
+      "Categories of personal data + legal bases (Art. 6) per processing activity",
+      "Recipients / sub-processors",
+      "International transfer safeguards (SCCs, IDTA, adequacy)",
+      "Data subject rights (Art. 15-22) + lodging a complaint with supervisory authority",
+      "Automated decision-making + profiling (Art. 22)"
+    ],
+    "notes": "Optional companion to a global Privacy Policy. Some operators prefer one global doc; others issue a standalone GDPR Notice for jurisdictional clarity. Either approach can satisfy Article 13/14."
+  },
+  {
+    "id": "ccpa_notice",
+    "name": "CCPA Notice",
+    "short_description": "Standalone California-targeted disclosure: categories collected, sold/shared, sources, purposes, retention, and how to exercise CCPA/CPRA rights (including 'Do Not Sell or Share My Personal Information').",
+    "audience": "California consumers specifically",
+    "mandatory_under": [],
+    "typical_sections": [
+      "Categories of personal information collected (12 CCPA categories)",
+      "Categories of sensitive personal information (CPRA categories)",
+      "Sources of personal information",
+      "Business or commercial purpose for collecting / selling / sharing",
+      "Categories of third parties shared with / sold to",
+      "Right to know / delete / correct / opt-out of sale / opt-out of sharing / limit use of sensitive PI",
+      "Authorized agent procedure",
+      "Non-discrimination notice",
+      "How to submit a verifiable request"
+    ],
+    "notes": "Required as a 'Notice at Collection' (§ 1798.100(a)) before or at the point of collection. Can live within the Privacy Policy or as a separate, California-targeted page."
+  },
+  {
+    "id": "ai_use_policy",
+    "name": "AI Use Policy",
+    "short_description": "Disclosure of how the operator uses AI / machine-learning / large language models in the product: which features are AI-driven, training data sources, transparency to users that they're interacting with AI.",
+    "audience": "Users of AI-enabled features, especially in EU under EU AI Act 2026",
+    "mandatory_under": ["eu_ai_act"],
+    "typical_sections": [
+      "Which product features use AI (LLMs, classifiers, recommender systems, generative models)",
+      "Risk classification under EU AI Act (prohibited / high-risk / limited / minimal)",
+      "Provider vs. deployer obligations",
+      "Article 50 transparency obligations — AI-generated content disclosure",
+      "Training data provenance (if customer data is used or not used)",
+      "Human oversight + appeal mechanism for automated decisions",
+      "AI literacy resources for users",
+      "Foundation-model / general-purpose AI notes"
+    ],
+    "notes": "Required under EU AI Act Article 50 for limited-risk AI systems (e.g., chatbots, deepfakes, AI-generated content). Optional for minimal-risk systems but increasingly considered a trust signal."
+  },
+  {
+    "id": "dpa",
+    "name": "Data Processing Agreement (DPA)",
+    "short_description": "Bilateral contract between a controller and a processor governing how the processor handles personal data on the controller's behalf. Mandated by GDPR Article 28.",
+    "audience": "B2B customers of the operator (when operator acts as processor)",
+    "mandatory_under": ["gdpr", "uk_gdpr"],
+    "typical_sections": [
+      "Identification of controller + processor + subject matter",
+      "Categories of data subjects + categories of personal data",
+      "Nature + purpose + duration of processing",
+      "Processor obligations (GDPR Art. 28 paragraphs 3 (a)-(h))",
+      "Sub-processor authorization mechanism",
+      "Technical + organizational measures (Annex 2)",
+      "Assistance with data subject requests",
+      "Breach notification timelines",
+      "International transfer mechanism (EU SCCs Module 2 / UK IDTA / Swiss FADP supplement)",
+      "Audit rights",
+      "Term + termination + return / deletion of data",
+      "Annex 1 (data categories), Annex 2 (TOMs), Annex 3 (sub-processors)"
+    ],
+    "notes": "Often signed via click-through or DPA portal at customer request. Larger customers may require negotiation of specific clauses (sub-processor approval thresholds, audit frequency, etc.)."
+  }
+]

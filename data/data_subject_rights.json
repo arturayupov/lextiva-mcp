@@ -1,0 +1,66 @@
+[
+  {
+    "id": "access",
+    "name": "Right of access",
+    "short_description": "Confirm whether the operator processes the data subject's personal data, and if so, obtain a copy along with prescribed metadata (purposes, categories, recipients, retention).",
+    "regulations": ["gdpr", "uk_gdpr", "ccpa_cpra", "vcdpa", "cpa", "ctdpa", "ucpa", "tdpsa", "ocpa", "mtcdpa", "fdbr", "pipeda"],
+    "typical_fulfilment_window_days": 30,
+    "notes": "GDPR Art. 15 / CCPA § 1798.100(c). Free of charge for the first request; subsequent requests within reasonable period may charge a fee for manifestly unfounded or excessive requests."
+  },
+  {
+    "id": "rectification",
+    "name": "Right to rectification / correction",
+    "short_description": "Have inaccurate personal data corrected, and incomplete personal data completed.",
+    "regulations": ["gdpr", "uk_gdpr", "ccpa_cpra", "vcdpa", "cpa", "ctdpa", "ucpa", "tdpsa", "ocpa", "mtcdpa", "fdbr", "pipeda"],
+    "typical_fulfilment_window_days": 30,
+    "notes": "GDPR Art. 16 / CPRA § 1798.106. Operator must notify any third parties to whom the data was disclosed, where feasible."
+  },
+  {
+    "id": "erasure",
+    "name": "Right to erasure (right to be forgotten)",
+    "short_description": "Have personal data deleted under specified circumstances (data no longer necessary, consent withdrawn, unlawful processing, etc.).",
+    "regulations": ["gdpr", "uk_gdpr", "ccpa_cpra", "vcdpa", "cpa", "ctdpa", "ucpa", "tdpsa", "ocpa", "mtcdpa", "fdbr"],
+    "typical_fulfilment_window_days": 30,
+    "notes": "GDPR Art. 17 / CCPA § 1798.105. Exceptions apply: legal obligations, freedom of expression, public interest, scientific research, legal claims."
+  },
+  {
+    "id": "portability",
+    "name": "Right to data portability",
+    "short_description": "Receive personal data in a structured, commonly used, machine-readable format, and transmit it to another controller without hindrance.",
+    "regulations": ["gdpr", "uk_gdpr", "ccpa_cpra", "vcdpa", "cpa", "ctdpa", "ucpa", "tdpsa", "ocpa", "mtcdpa", "fdbr"],
+    "typical_fulfilment_window_days": 30,
+    "notes": "GDPR Art. 20 / CPRA § 1798.130. Applies only to data the data subject provided to the controller, processed by automated means under consent or contract."
+  },
+  {
+    "id": "restriction",
+    "name": "Right to restriction of processing",
+    "short_description": "Have processing restricted (the data remains stored but is not actively processed) pending verification of accuracy, for legal claims, or where the data subject objects to processing.",
+    "regulations": ["gdpr", "uk_gdpr"],
+    "typical_fulfilment_window_days": 30,
+    "notes": "GDPR Art. 18. Not present in US state laws — US analog is typically the 'right to opt-out' or 'right to limit use of sensitive PI'."
+  },
+  {
+    "id": "objection",
+    "name": "Right to object",
+    "short_description": "Object to processing of personal data, especially when processing is based on legitimate interest, for direct marketing, or for scientific / statistical research.",
+    "regulations": ["gdpr", "uk_gdpr"],
+    "typical_fulfilment_window_days": 30,
+    "notes": "GDPR Art. 21. For direct marketing, the right is absolute — the operator must cease without discretion."
+  },
+  {
+    "id": "opt_out_sale_or_sharing",
+    "name": "Right to opt out of sale or sharing",
+    "short_description": "Direct the operator to stop selling personal information to third parties or sharing it for cross-context behavioral advertising.",
+    "regulations": ["ccpa_cpra", "vcdpa", "cpa", "ctdpa", "ucpa", "tdpsa", "ocpa", "mtcdpa", "fdbr", "caloppa"],
+    "typical_fulfilment_window_days": 15,
+    "notes": "CCPA § 1798.120 / CPRA expanded to include 'sharing' for cross-context behavioral advertising. GPC (Global Privacy Control) signal must be honored as a valid opt-out request in CA/CO/CT and others."
+  },
+  {
+    "id": "automated_decision_making",
+    "name": "Right to not be subject to automated decision-making / profiling",
+    "short_description": "Not be subject to a decision based solely on automated processing (including profiling) that produces legal or similarly significant effects, except in limited circumstances.",
+    "regulations": ["gdpr", "uk_gdpr", "ccpa_cpra", "vcdpa", "cpa", "ctdpa", "fdbr"],
+    "typical_fulfilment_window_days": 30,
+    "notes": "GDPR Art. 22. US state analogs grant the right to opt out of profiling 'in furtherance of decisions that produce legal or similarly significant effects.' Implementation requires meaningful human review."
+  }
+]

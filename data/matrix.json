@@ -1,0 +1,286 @@
+[
+  {
+    "regulation_id": "gdpr",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Identity + contact details of controller (and EU representative under Art. 27 if applicable)",
+      "Categories of personal data + sources",
+      "Purposes of processing + Art. 6 legal bases per purpose",
+      "Recipients / categories of recipients (sub-processors)",
+      "International transfer mechanism (SCCs / IDTA / adequacy)",
+      "Retention periods per data category",
+      "Data subject rights (Art. 15-22)",
+      "Right to lodge complaint with supervisory authority",
+      "Children's data (Art. 8 — minimum age depends on Member State)",
+      "Automated decision-making + profiling disclosure (Art. 22)"
+    ],
+    "notes": "GDPR Art. 13 applies when data is collected from data subject; Art. 14 applies when obtained from third party.",
+    "sources": ["https://eur-lex.europa.eu/eli/reg/2016/679/oj"]
+  },
+  {
+    "regulation_id": "gdpr",
+    "document_id": "cookie_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["Cookie categories + purpose + duration + party", "Withdrawal of consent mechanism"],
+    "notes": "Driven by ePrivacy Art. 5(3) consent requirement, but GDPR governs cookie data as personal data once linked to identifier."
+  },
+  {
+    "regulation_id": "gdpr",
+    "document_id": "dpa",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "GDPR Art. 28(3)(a)-(h) — 8 mandatory processor obligations",
+      "Sub-processor authorization mechanism (Art. 28(2))",
+      "Standard Contractual Clauses Module 2 for non-EU transfers",
+      "TOMs (Annex 2)",
+      "Breach notification timelines (≤72h to controller)"
+    ],
+    "notes": "Required whenever a processor handles personal data on a controller's behalf."
+  },
+  {
+    "regulation_id": "gdpr",
+    "document_id": "gdpr_notice",
+    "required": false,
+    "optional": true,
+    "required_clauses": [],
+    "notes": "A standalone GDPR Notice is optional; same content can live in the Privacy Policy. Some operators prefer separation for jurisdictional clarity."
+  },
+  {
+    "regulation_id": "uk_gdpr",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["Mirror of GDPR Art. 13-14 plus UK-specific items (Information Commissioner's Office complaint pathway)"],
+    "notes": "Substantially identical to GDPR with UK-specific supervisory authority + Data Protection Act 2018 cross-references."
+  },
+  {
+    "regulation_id": "uk_gdpr",
+    "document_id": "dpa",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["UK IDTA or Addendum to EU SCCs for non-UK transfers"],
+    "notes": "IDTA (International Data Transfer Agreement) replaces EU SCCs for transfers from UK to non-adequate countries."
+  },
+  {
+    "regulation_id": "eprivacy",
+    "document_id": "cookie_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Consent before non-essential cookies (Art. 5(3))",
+      "Per-cookie disclosure (name, purpose, duration)",
+      "Withdrawal mechanism (easy as giving)"
+    ],
+    "sources": ["https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058"]
+  },
+  {
+    "regulation_id": "uk_pecr",
+    "document_id": "cookie_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["Cookie consent + per-cookie disclosure (mirror of ePrivacy)"]
+  },
+  {
+    "regulation_id": "eu_ai_act",
+    "document_id": "ai_use_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Risk classification (prohibited / high-risk / limited / minimal) under Art. 5-6",
+      "Art. 50 transparency obligations (AI-generated content disclosure, deepfake labeling, chatbot identification)",
+      "Provider vs. deployer obligation split",
+      "Foundation-model / GPAI disclosure (Art. 53-55) if applicable",
+      "Conformity assessment evidence for high-risk systems (Art. 43)"
+    ],
+    "sources": ["https://eur-lex.europa.eu/eli/reg/2024/1689/oj"]
+  },
+  {
+    "regulation_id": "eu_ai_act",
+    "document_id": "privacy_policy",
+    "required": false,
+    "optional": true,
+    "required_clauses": [],
+    "notes": "If AI features process personal data, Privacy Policy must disclose. Many operators bundle AI Use Policy content into Privacy Policy rather than a separate doc."
+  },
+  {
+    "regulation_id": "coppa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Notice of operator's collection practices for children under 13 (16 CFR § 312.4)",
+      "Verifiable parental consent mechanism description",
+      "Right to review + delete child's PI",
+      "Operator contact info"
+    ],
+    "sources": ["https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa"]
+  },
+  {
+    "regulation_id": "ccpa_cpra",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Categories of PI collected (12 categories from § 1798.140)",
+      "Categories of sensitive PI (CPRA)",
+      "Categories of sources",
+      "Business or commercial purpose for collection / sale / sharing",
+      "Categories of third parties (recipients)",
+      "Consumer rights summary + how to exercise",
+      "'Do Not Sell or Share My Personal Information' link",
+      "'Limit the Use of My Sensitive Personal Information' link (CPRA)",
+      "Methods for submitting requests",
+      "Authorized agent procedure",
+      "Non-discrimination notice"
+    ],
+    "sources": ["https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=3.&part=4.&lawCode=CIV&title=1.81.5"]
+  },
+  {
+    "regulation_id": "ccpa_cpra",
+    "document_id": "ccpa_notice",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["Notice at Collection per § 1798.100(a) — before / at collection"],
+    "notes": "Can live in the Privacy Policy or as a separate California-targeted page. Either approach satisfies § 1798.100."
+  },
+  {
+    "regulation_id": "ccpa_cpra",
+    "document_id": "cookie_policy",
+    "required": false,
+    "optional": true,
+    "required_clauses": [],
+    "notes": "CCPA does not mandate a standalone Cookie Policy, but cookie data linked to a CA consumer is PI under CCPA — disclosure obligations attach via the Privacy Policy."
+  },
+  {
+    "regulation_id": "caloppa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Conspicuously posted Privacy Policy",
+      "Categories of PI collected + categories of third parties shared with",
+      "Process for review + changes notification mechanism",
+      "Disclosure of DNT signal response",
+      "Disclosure of third-party tracking on the site"
+    ],
+    "sources": ["https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=8.&part=2.&lawCode=BPC&title=1.&chapter=22."]
+  },
+  {
+    "regulation_id": "vcdpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Categories of PI processed",
+      "Purposes of processing",
+      "Categories of third parties shared with",
+      "Consumer rights + how to exercise (VCDPA-specific procedure including appeal)",
+      "Data Protection Assessment requirement notice (if applicable)"
+    ],
+    "sources": ["https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/"]
+  },
+  {
+    "regulation_id": "vcdpa",
+    "document_id": "dpa",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["§ 59.1-580 controller-processor agreement requirements"]
+  },
+  {
+    "regulation_id": "cpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "CPA-specific consumer rights summary",
+      "GPC recognition statement (Colorado is GPC-mandatory)",
+      "Universal Opt-Out Mechanism (UOOM) recognition statement",
+      "Appeal mechanism for denied requests"
+    ]
+  },
+  {
+    "regulation_id": "ctdpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["CTDPA-specific consumer rights + appeals"]
+  },
+  {
+    "regulation_id": "ucpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["UCPA-specific consumer rights (no right to correct)"]
+  },
+  {
+    "regulation_id": "tdpsa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Texas-specific notice: 'Texas residents may have additional rights'",
+      "Sensitive data sale notice (must appear in same size + font as primary text)"
+    ]
+  },
+  {
+    "regulation_id": "ocpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["OCPA-specific consumer rights"]
+  },
+  {
+    "regulation_id": "mtcdpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": ["Montana-specific consumer rights"]
+  },
+  {
+    "regulation_id": "fdbr",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "FDBR-specific rights including opt-out of profiling for significant decisions",
+      "Sensitive data consent disclosure (FDBR requires opt-in)"
+    ]
+  },
+  {
+    "regulation_id": "pipeda",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Identity of accountable person (Privacy Officer)",
+      "Purposes for which PI is collected",
+      "Means of access to PI + correction",
+      "10 PIPEDA fair information principles applied to operator's context"
+    ],
+    "sources": ["https://laws-lois.justice.gc.ca/eng/acts/p-8.6/"]
+  },
+  {
+    "regulation_id": "casl",
+    "document_id": "terms_of_service",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Description of consent obtained (express or implied)",
+      "Sender identification + contact info",
+      "Unsubscribe mechanism (functional for 60 days post-message)",
+      "Consent record-keeping commitment"
+    ]
+  },
+  {
+    "regulation_id": "casl",
+    "document_id": "privacy_policy",
+    "required": false,
+    "optional": true,
+    "required_clauses": [],
+    "notes": "CASL itself doesn't mandate the Privacy Policy, but disclosure of marketing-consent handling typically lives in Privacy Policy or a separate CASL-specific section."
+  }
+]
