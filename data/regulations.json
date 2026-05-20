@@ -305,5 +305,197 @@
     ],
     "data_subject_rights": [],
     "supervisory_authority": "Canadian Radio-television and Telecommunications Commission (CRTC)"
+  },
+  {
+    "id": "icdpa",
+    "name": "Iowa Consumer Data Protection Act",
+    "short_name": "ICDPA",
+    "jurisdiction_id": "us_ia",
+    "effective_date": "2025-01-01",
+    "scope": "Personal data of Iowa residents collected by controllers meeting thresholds (100k+ consumers OR 25k+ + 50%+ revenue from sale of PI).",
+    "official_url": "https://www.legis.iowa.gov/legislation/BillBook?ba=SF262&ga=90",
+    "applicable_to": ["for-profit controllers meeting ICDPA thresholds"],
+    "key_articles": [
+      { "article": "Section 715D.3", "title": "Consumer rights (no right to correct)", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 715D.4", "title": "Privacy notice requirements", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "erasure", "portability", "opt_out_sale_or_sharing"],
+    "supervisory_authority": "Iowa Attorney General",
+    "notes": "Narrower scope than VCDPA/CPA: no right to correct, no profiling opt-out, no recognition of universal opt-out mechanisms."
+  },
+  {
+    "id": "tipa",
+    "name": "Tennessee Information Protection Act",
+    "short_name": "TIPA",
+    "jurisdiction_id": "us_tn",
+    "effective_date": "2025-07-01",
+    "scope": "Personal information of Tennessee residents. Thresholds: >$25M revenue + 175k+ consumers OR 25k+ + 50%+ revenue from sale.",
+    "official_url": "https://www.capitol.tn.gov/Bills/113/Bill/HB1181.pdf",
+    "applicable_to": ["for-profit controllers meeting TIPA thresholds"],
+    "key_articles": [
+      { "article": "Section 47-18-3204", "title": "Consumer rights", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 47-18-3213", "title": "Privacy program affirmative defense (NIST Privacy Framework)", "doc_implications": [] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Tennessee Attorney General",
+    "notes": "Distinctive: provides an affirmative defense for controllers who maintain a written privacy program reasonably conforming to NIST Privacy Framework v1.0 — the first US state law to formalise a NIST-aligned safe harbor."
+  },
+  {
+    "id": "dpdpa",
+    "name": "Delaware Personal Data Privacy Act",
+    "short_name": "DPDPA",
+    "jurisdiction_id": "us_de",
+    "effective_date": "2025-01-01",
+    "scope": "Personal data of Delaware residents. Low thresholds (35k+ consumers OR 10k+ + 20%+ revenue from sale) — among the lowest in the US.",
+    "official_url": "https://legis.delaware.gov/BillDetail?LegislationId=140388",
+    "applicable_to": ["for-profit + non-profit controllers meeting DPDPA thresholds"],
+    "key_articles": [
+      { "article": "Section 12D-104", "title": "Consumer rights", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 12D-106", "title": "Universal opt-out mechanism recognition", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Delaware Department of Justice (Attorney General)",
+    "notes": "Distinctive: applies to non-profits (unusual among state laws) + GPC/UOOM mandatory. Lower thresholds catch many SMBs that escape VCDPA/CPA."
+  },
+  {
+    "id": "ndpa",
+    "name": "Nebraska Data Privacy Act",
+    "short_name": "NDPA",
+    "jurisdiction_id": "us_ne",
+    "effective_date": "2025-01-01",
+    "scope": "Personal data of Nebraska residents. Closely tracks Texas TDPSA — applies broadly without a revenue threshold (small-business carve-outs apply).",
+    "official_url": "https://nebraskalegislature.gov/FloorDocs/108/PDF/Slip/LB1074.pdf",
+    "applicable_to": ["any entity processing PD of NE residents not qualifying for small-business exemption"],
+    "key_articles": [
+      { "article": "Section 87-1104", "title": "Consumer rights", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 87-1105", "title": "Privacy notice requirements", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Nebraska Attorney General"
+  },
+  {
+    "id": "nhcdpa",
+    "name": "New Hampshire Consumer Data Protection Act",
+    "short_name": "NHCDPA",
+    "jurisdiction_id": "us_nh",
+    "effective_date": "2025-01-01",
+    "scope": "Personal data of New Hampshire residents. Thresholds: 100k+ consumers OR 25k+ + 25%+ revenue from sale.",
+    "official_url": "http://www.gencourt.state.nh.us/bill_status/billinfo.aspx?id=1453&inflect=2",
+    "applicable_to": ["for-profit controllers meeting NHCDPA thresholds"],
+    "key_articles": [
+      { "article": "RSA 507-H:6", "title": "Consumer rights", "doc_implications": ["privacy_policy"] },
+      { "article": "RSA 507-H:7", "title": "Universal opt-out mechanism recognition", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "New Hampshire Attorney General"
+  },
+  {
+    "id": "njdpa",
+    "name": "New Jersey Data Privacy Act",
+    "short_name": "NJDPA",
+    "jurisdiction_id": "us_nj",
+    "effective_date": "2025-01-15",
+    "scope": "Personal data of New Jersey residents. Thresholds: 100k+ consumers OR 25k+ + revenue from sale.",
+    "official_url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/266_.PDF",
+    "applicable_to": ["for-profit controllers meeting NJDPA thresholds"],
+    "key_articles": [
+      { "article": "Section 5", "title": "Consumer rights including profiling opt-out", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 6", "title": "Privacy notice + universal opt-out recognition", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "New Jersey Division of Consumer Affairs",
+    "notes": "Distinctive: requires data protection assessments for processing presenting heightened risk + explicit GPC recognition + financial-data carve-outs harmonised with GLBA."
+  },
+  {
+    "id": "mcdpa",
+    "name": "Minnesota Consumer Data Privacy Act",
+    "short_name": "MCDPA",
+    "jurisdiction_id": "us_mn",
+    "effective_date": "2025-07-31",
+    "scope": "Personal data of Minnesota residents. Thresholds: 100k+ consumers OR 25k+ + 25%+ revenue from sale.",
+    "official_url": "https://www.revisor.mn.gov/statutes/cite/325O",
+    "applicable_to": ["for-profit controllers meeting MCDPA thresholds"],
+    "key_articles": [
+      { "article": "Section 325O.06", "title": "Consumer rights including right to question profiling decisions", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 325O.07", "title": "Universal opt-out + data-protection-assessment requirements", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Minnesota Attorney General",
+    "notes": "Distinctive: explicit right to question profiling decisions + know the reason for the decision + reasonable opportunity to review the decision with a natural person."
+  },
+  {
+    "id": "modpa",
+    "name": "Maryland Online Data Privacy Act",
+    "short_name": "MODPA",
+    "jurisdiction_id": "us_md",
+    "effective_date": "2025-10-01",
+    "scope": "Personal data of Maryland residents. Thresholds: 35k+ consumers OR 10k+ + 20%+ revenue from sale — among the lowest in the US.",
+    "official_url": "https://mgaleg.maryland.gov/2024RS/bills/sb/sb0541F.pdf",
+    "applicable_to": ["for-profit controllers meeting MODPA thresholds"],
+    "key_articles": [
+      { "article": "Section 14-4604", "title": "Data minimization mandate — collection strictly necessary to provide the requested product/service", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 14-4605", "title": "Heightened sensitive-data restrictions (consent + minor PI protection)", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "opt_out_sale_or_sharing", "automated_decision_making"],
+    "supervisory_authority": "Maryland Office of the Attorney General — Consumer Protection Division",
+    "notes": "Distinctive (and strictest among 2025 US state laws): mandatory data minimization tied to the specific product/service requested, near-total ban on selling sensitive personal data, prohibition on processing minors' (<18) personal data for targeted advertising without consent."
+  },
+  {
+    "id": "lgpd",
+    "name": "Lei Geral de Proteção de Dados",
+    "short_name": "LGPD",
+    "jurisdiction_id": "br",
+    "effective_date": "2020-08-14",
+    "scope": "Personal data of natural persons in Brazilian territory, regardless of where the data controller is located (extraterritorial application — Article 3).",
+    "official_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "applicable_to": ["data controllers + processors of Brazilian residents' personal data"],
+    "key_articles": [
+      { "article": "Article 7", "title": "Lawful bases for processing (10 bases — broader than GDPR's 6)", "doc_implications": ["privacy_policy"] },
+      { "article": "Articles 9-10", "title": "Right to information + access", "doc_implications": ["privacy_policy"] },
+      { "article": "Article 18", "title": "Data subject rights (9 rights — confirmation, access, correction, anonymization, portability, deletion, info on sharing, revocation of consent, review of automated decisions)", "doc_implications": ["privacy_policy"] },
+      { "article": "Article 33", "title": "International data transfer mechanisms", "doc_implications": ["dpa"] },
+      { "article": "Article 41", "title": "DPO (Data Protection Officer) requirement", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "objection", "automated_decision_making"],
+    "supervisory_authority": "ANPD — Autoridade Nacional de Proteção de Dados",
+    "notes": "Closely modeled on GDPR with Brazilian-specific additions (10 lawful bases instead of 6; DPO mandatory for most processing). Maximum fines: 2% of Brazilian-revenue, capped at BRL 50M per violation."
+  },
+  {
+    "id": "quebec_law_25",
+    "name": "An Act to modernize legislative provisions as regards the protection of personal information (Bill 64 / Law 25)",
+    "short_name": "Quebec Law 25",
+    "jurisdiction_id": "ca_qc",
+    "effective_date": "2024-09-22",
+    "scope": "Personal information of Quebec residents collected by enterprises operating in Quebec. Phased enforcement 2022–2024; full applicability from 22 September 2024.",
+    "official_url": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2021/2021C25A.PDF",
+    "applicable_to": ["enterprises (private + public) operating in Quebec"],
+    "key_articles": [
+      { "article": "Section 3.1", "title": "Privacy officer (mandatory)", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 8", "title": "Confidentiality incident notification (72h to CAI)", "doc_implications": ["privacy_policy", "dpa"] },
+      { "article": "Section 12.1", "title": "Privacy by default for technological products", "doc_implications": ["privacy_policy"] },
+      { "article": "Section 27", "title": "Data portability + right to deindexation", "doc_implications": ["privacy_policy"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "objection", "automated_decision_making"],
+    "supervisory_authority": "Commission d'accès à l'information du Québec (CAI)",
+    "notes": "Most rigorous Canadian provincial privacy law. Substitutes for PIPEDA in Quebec. Distinctive features: mandatory privacy impact assessments before any personal-data tech project, right to deindexation (similar to EU 'right to be forgotten'), max fines up to 4% of worldwide turnover (mirrors GDPR Article 83(5))."
+  },
+  {
+    "id": "fadp_revised",
+    "name": "Federal Act on Data Protection (revised)",
+    "short_name": "Swiss FADP",
+    "jurisdiction_id": "ch",
+    "effective_date": "2023-09-01",
+    "scope": "Personal data of natural persons in Switzerland. Revised FADP aligned with GDPR for adequacy-decision parity.",
+    "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+    "applicable_to": ["data controllers + processors of Swiss residents' personal data"],
+    "key_articles": [
+      { "article": "Article 6", "title": "Principles of data processing", "doc_implications": ["privacy_policy"] },
+      { "article": "Articles 19-21", "title": "Information obligations + access rights", "doc_implications": ["privacy_policy"] },
+      { "article": "Article 24", "title": "Notification of data security breaches (FDPIC)", "doc_implications": ["privacy_policy", "dpa"] },
+      { "article": "Article 31", "title": "International data transfer adequacy decisions", "doc_implications": ["dpa"] }
+    ],
+    "data_subject_rights": ["access", "rectification", "erasure", "portability", "objection"],
+    "supervisory_authority": "Federal Data Protection and Information Commissioner (FDPIC)",
+    "notes": "Provides EU adequacy decision parity post-2023 revision. Swiss-specific addendum required for EU SCCs Module 2 transfers to align with FADP. Maximum fines: CHF 250,000 (lower than GDPR's percentage-based ceilings)."
   }
 ]

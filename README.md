@@ -2,8 +2,8 @@
 
 > A [Model Context Protocol](https://modelcontextprotocol.io) server that
 > exposes the [Lextiva compliance reference dataset](https://github.com/arturayupov/compliance-matrix)
-> — 18 privacy + AI regulations × 21 jurisdictions × 7 document types ×
-> 8 data-subject rights × 27 (regulation × document) matrix rows — to
+> — 29 privacy + AI regulations × 24 jurisdictions × 7 document types ×
+> 8 data-subject rights × 41 (regulation × document) matrix rows — to
 > any MCP-aware AI agent (Claude Desktop, Cursor, Cody, Continue, Cline,
 > your custom in-house client).
 >

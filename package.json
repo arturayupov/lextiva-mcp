@@ -1,7 +1,7 @@
 {
   "name": "@arturayupov/lextiva-mcp",
-  "version": "1.0.0",
-  "description": "MCP server exposing the Lextiva compliance reference dataset — 18 privacy + AI regulations, jurisdictions, document types, data-subject rights, and the matrix between them. Lets Claude / Cursor / any MCP-aware AI agent answer privacy and compliance questions with verifiable, primary-sourced data.",
+  "version": "1.1.0",
+  "description": "MCP server exposing the Lextiva compliance reference dataset — 29 privacy + AI regulations (incl. LGPD, Quebec Law 25, Swiss FADP, 18 US state laws), jurisdictions, document types, data-subject rights, and the matrix between them. Lets Claude / Cursor / any MCP-aware AI agent answer privacy and compliance questions with verifiable, primary-sourced data.",
   "type": "module",
   "bin": {
     "lextiva-mcp": "dist/index.js"

@@ -104,56 +104,47 @@
     "notes": "High $1B revenue threshold means only very large enterprises are in scope."
   },
   {
-    "id": "ca",
-    "name": "Canada",
-    "iso_code": "CA",
-    "type": "country",
-    "regulations": ["pipeda", "casl"],
-    "population_millions": 40,
-    "notes": "Provincial laws (Alberta PIPA, BC PIPA, Quebec Law 25) can substitute for PIPEDA in those provinces."
-  },
-  {
     "id": "us_ia",
     "name": "Iowa",
     "iso_code": "US-IA",
     "type": "us_state",
-    "regulations": [],
+    "regulations": ["icdpa"],
     "population_millions": 3.2,
-    "notes": "Iowa Consumer Data Protection Act effective 2025-01-01. Not yet in this dataset; PRs welcome."
+    "notes": "Iowa CDPA effective 2025-01-01. Narrower than VCDPA/CPA — no right to correct, no profiling opt-out, no UOOM recognition."
   },
   {
     "id": "us_tn",
     "name": "Tennessee",
     "iso_code": "US-TN",
     "type": "us_state",
-    "regulations": [],
+    "regulations": ["tipa"],
     "population_millions": 7.0,
-    "notes": "TIPA effective 2025-07-01. Not yet in this dataset; PRs welcome."
+    "notes": "TIPA effective 2025-07-01. Distinctive: NIST Privacy Framework affirmative defense — first US state to formalise NIST-aligned safe harbor."
   },
   {
     "id": "us_de",
     "name": "Delaware",
     "iso_code": "US-DE",
     "type": "us_state",
-    "regulations": [],
+    "regulations": ["dpdpa"],
     "population_millions": 1.0,
-    "notes": "DPDPA effective 2025-01-01. Not yet in this dataset; PRs welcome."
+    "notes": "DPDPA effective 2025-01-01. Lower thresholds catch SMBs; applies to non-profits."
   },
   {
     "id": "us_ne",
     "name": "Nebraska",
     "iso_code": "US-NE",
     "type": "us_state",
-    "regulations": [],
+    "regulations": ["ndpa"],
     "population_millions": 2.0,
-    "notes": "NDPA effective 2025-01-01."
+    "notes": "NDPA effective 2025-01-01. Tracks Texas TDPSA — broad application without revenue threshold."
   },
   {
     "id": "us_nh",
     "name": "New Hampshire",
     "iso_code": "US-NH",
     "type": "us_state",
-    "regulations": [],
+    "regulations": ["nhcdpa"],
     "population_millions": 1.4,
     "notes": "NHCDPA effective 2025-01-01."
   },
@@ -162,26 +153,62 @@
     "name": "New Jersey",
     "iso_code": "US-NJ",
     "type": "us_state",
-    "regulations": [],
+    "regulations": ["njdpa"],
     "population_millions": 9.3,
-    "notes": "NJDPA effective 2025-01-15."
+    "notes": "NJDPA effective 2025-01-15. Explicit GPC recognition + data protection assessments."
   },
   {
     "id": "us_mn",
     "name": "Minnesota",
     "iso_code": "US-MN",
     "type": "us_state",
-    "regulations": [],
+    "regulations": ["mcdpa"],
     "population_millions": 5.7,
-    "notes": "MCDPA effective 2025-07-31."
+    "notes": "MCDPA effective 2025-07-31. Distinctive: right to question + review profiling decisions with a natural person."
   },
   {
     "id": "us_md",
     "name": "Maryland",
     "iso_code": "US-MD",
     "type": "us_state",
-    "regulations": [],
+    "regulations": ["modpa"],
     "population_millions": 6.2,
-    "notes": "Maryland Online Data Privacy Act effective 2025-10-01. Distinctive: data minimization mandate."
+    "notes": "MODPA effective 2025-10-01. Strictest 2025 state law: data-minimization mandate, near-total sensitive-data sale ban, <18 targeted-ad opt-in."
+  },
+  {
+    "id": "ca",
+    "name": "Canada",
+    "iso_code": "CA",
+    "type": "country",
+    "regulations": ["pipeda", "casl"],
+    "population_millions": 40,
+    "notes": "Federal PIPEDA + provincial substitution: Alberta PIPA, BC PIPA, Quebec Law 25 substitute for PIPEDA in those provinces."
+  },
+  {
+    "id": "ca_qc",
+    "name": "Quebec (Canada)",
+    "iso_code": "CA-QC",
+    "type": "subnational",
+    "regulations": ["quebec_law_25"],
+    "population_millions": 8.7,
+    "notes": "Most rigorous Canadian provincial privacy law. Substitutes for federal PIPEDA. Mandatory PIAs + right to deindexation."
+  },
+  {
+    "id": "br",
+    "name": "Brazil",
+    "iso_code": "BR",
+    "type": "country",
+    "regulations": ["lgpd"],
+    "population_millions": 215,
+    "notes": "LGPD modeled on GDPR with Brazilian-specific additions (10 lawful bases vs 6; mandatory DPO). Enforced by ANPD."
+  },
+  {
+    "id": "ch",
+    "name": "Switzerland",
+    "iso_code": "CH",
+    "type": "country",
+    "regulations": ["fadp_revised"],
+    "population_millions": 8.8,
+    "notes": "Revised FADP (2023) aligned with GDPR for EU adequacy decision parity. FDPIC supervises."
   }
 ]

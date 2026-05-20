@@ -282,5 +282,182 @@
     "optional": true,
     "required_clauses": [],
     "notes": "CASL itself doesn't mandate the Privacy Policy, but disclosure of marketing-consent handling typically lives in Privacy Policy or a separate CASL-specific section."
+  },
+  {
+    "regulation_id": "icdpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "ICDPA-specific consumer rights (access / delete / portability / opt-out — no right to correct)",
+      "Statement that Iowa residents may have additional rights under federal or other state law"
+    ],
+    "notes": "Narrower than VCDPA/CPA: no right to correct, no profiling opt-out, no universal opt-out mechanism recognition."
+  },
+  {
+    "regulation_id": "tipa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "TIPA-specific consumer rights summary",
+      "Appeal mechanism for denied requests",
+      "Optional: reference to written privacy program for NIST affirmative defense"
+    ],
+    "notes": "TIPA provides an affirmative defense for controllers maintaining a written privacy program conforming to NIST Privacy Framework v1.0. Privacy policy can reference the program."
+  },
+  {
+    "regulation_id": "dpdpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "DPDPA-specific consumer rights summary",
+      "GPC / Universal Opt-Out Mechanism recognition statement",
+      "Sensitive-data category disclosure (opt-in consent required for sensitive data)",
+      "Children's data (<18) handling — opt-in for processing"
+    ],
+    "notes": "Applies to non-profits + lower thresholds (35k consumers OR 10k + 20% revenue from sale)."
+  },
+  {
+    "regulation_id": "ndpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "NDPA-specific consumer rights summary",
+      "Sensitive data sale notice (specific font + placement requirements)",
+      "Small-business exemption applicability statement"
+    ]
+  },
+  {
+    "regulation_id": "nhcdpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "NHCDPA-specific consumer rights summary",
+      "Universal opt-out mechanism recognition statement",
+      "Appeal process for denied data requests"
+    ]
+  },
+  {
+    "regulation_id": "njdpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "NJDPA-specific consumer rights including profiling opt-out",
+      "GPC / Universal Opt-Out Mechanism recognition statement",
+      "Sensitive data + financial-data carve-out disclosure (GLBA-harmonised)",
+      "Data Protection Assessment requirement notice (for heightened-risk processing)"
+    ]
+  },
+  {
+    "regulation_id": "mcdpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "MCDPA-specific consumer rights summary",
+      "Right to question profiling decisions + access reason + natural-person review pathway",
+      "Universal opt-out mechanism recognition",
+      "Data Protection Assessment requirement notice"
+    ]
+  },
+  {
+    "regulation_id": "modpa",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "MODPA-specific consumer rights summary",
+      "Data minimization commitment — collection strictly necessary to provide the requested product/service",
+      "Near-total ban on selling sensitive personal data (statement)",
+      "Targeted advertising opt-in for minors (<18)",
+      "Universal opt-out mechanism recognition"
+    ],
+    "notes": "Strictest among 2025 US state laws. Data minimization is the load-bearing distinction."
+  },
+  {
+    "regulation_id": "lgpd",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Identity + contact details of controller AND Data Protection Officer (DPO mandatory)",
+      "Categories of personal data + lawful basis per processing activity (10 LGPD bases, broader than GDPR's 6)",
+      "Data subject rights (9 rights — Article 18 of LGPD)",
+      "International transfer mechanism (Article 33: adequacy / SCCs / consent / specific authorization)",
+      "Retention + deletion criteria",
+      "Right to lodge complaint with ANPD"
+    ],
+    "sources": ["https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"]
+  },
+  {
+    "regulation_id": "lgpd",
+    "document_id": "dpa",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Article 33 international transfer mechanism (adequacy + SCCs equivalents)",
+      "Sub-processor authorization",
+      "Breach notification timelines (without undue delay, ANPD-defined window)",
+      "DPO designation + contact"
+    ]
+  },
+  {
+    "regulation_id": "quebec_law_25",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Privacy officer identity + contact (mandatory under Section 3.1)",
+      "Confidentiality incident notification commitment (72h to CAI)",
+      "Privacy-by-default disclosure for technological products",
+      "Data portability + right to deindexation explanation",
+      "Categories of personal information + purpose per category",
+      "Cross-border transfer impact assessment (PIA) commitment"
+    ],
+    "sources": ["https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2021/2021C25A.PDF"]
+  },
+  {
+    "regulation_id": "quebec_law_25",
+    "document_id": "dpa",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Privacy impact assessment (PIA) for tech projects",
+      "Cross-border transfer assessment",
+      "Confidentiality incident notification chain (72h to CAI)",
+      "Sub-processor authorization"
+    ]
+  },
+  {
+    "regulation_id": "fadp_revised",
+    "document_id": "privacy_policy",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Identity of controller + FDPIC contact information",
+      "Purposes of processing (Article 6 principles)",
+      "Categories of personal data + recipients",
+      "International transfers — adequacy or supplementary safeguards",
+      "Data subject rights (access, rectification, erasure, portability, objection)",
+      "Breach notification commitment (Article 24 — to FDPIC)"
+    ],
+    "sources": ["https://www.fedlex.admin.ch/eli/cc/2022/491/en"]
+  },
+  {
+    "regulation_id": "fadp_revised",
+    "document_id": "dpa",
+    "required": true,
+    "optional": false,
+    "required_clauses": [
+      "Swiss adequacy / supplementary safeguards for transfers",
+      "Swiss-specific addendum to EU SCCs Module 2 for EU→CH transfers",
+      "Sub-processor authorization + audit rights",
+      "FDPIC breach notification chain"
+    ]
   }
 ]
